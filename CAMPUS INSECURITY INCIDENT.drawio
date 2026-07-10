@@ -1,0 +1,87 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="KEZL88hWJFOlRD0ZN_zf">
+    <mxGraphModel dx="860" dy="473" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-19" edge="1" parent="1" source="v1GXVv18JTcF0x2yr8gm-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="v1GXVv18JTcF0x2yr8gm-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-1" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="560" x="140" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-4" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="CAMPUS INSECURITY" vertex="1">
+          <mxGeometry height="80" width="80" x="700" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-9" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.diag_stripe;dx=10;direction=south;" value="" vertex="1">
+          <mxGeometry height="50" width="70" x="550" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-11" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.diag_stripe;dx=10;direction=south;" value="" vertex="1">
+          <mxGeometry height="50" width="70" x="370" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-12" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.diag_stripe;dx=10;direction=south;" value="" vertex="1">
+          <mxGeometry height="50" width="80" x="230" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-15" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.diag_stripe;dx=10;direction=east;" value="" vertex="1">
+          <mxGeometry height="50" width="70" x="370" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-16" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.diag_stripe;dx=10;direction=east;" value="" vertex="1">
+          <mxGeometry height="50" width="80" x="230" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-18" edge="1" parent="1" source="v1GXVv18JTcF0x2yr8gm-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0;exitY=0;exitDx=8.333333333333334;exitDy=60;exitPerimeter=0;entryX=0.1;entryY=0.85;entryDx=0;entryDy=0;entryPerimeter=0;" target="v1GXVv18JTcF0x2yr8gm-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-21" edge="1" parent="1" source="v1GXVv18JTcF0x2yr8gm-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=50;exitDy=20;exitPerimeter=0;" target="v1GXVv18JTcF0x2yr8gm-14" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="430" as="sourcePoint" />
+            <mxPoint x="590" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-14" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.diag_stripe;dx=10;direction=east;" value="" vertex="1">
+          <mxGeometry height="50" width="70" x="550" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-22" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="TECHNOLOGY" vertex="1">
+          <mxGeometry height="80" width="80" x="190" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-23" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="ENVIRONMENT" vertex="1">
+          <mxGeometry height="80" width="80" x="350" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-24" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="PEOPLE" vertex="1">
+          <mxGeometry height="80" width="80" x="500" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-25" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="MANAGEMENT" vertex="1">
+          <mxGeometry height="80" width="80" x="520" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-26" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="SECURITY" vertex="1">
+          <mxGeometry height="80" width="80" x="330" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-27" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="POLICIES" vertex="1">
+          <mxGeometry height="80" width="80" x="200" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-29" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;" value="CULTISM&lt;div&gt;DRUG ABUSE&lt;/div&gt;&lt;div&gt;THEFT GANG&lt;/div&gt;">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+            <mxPoint x="509" y="272" as="sourcePoint" />
+            <mxPoint x="589" y="272" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="POOR STREET LIGHTING&lt;div&gt;ISOLATED HOSTEL&lt;/div&gt;&lt;div&gt;POOR ROAD NETWORK&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="360" y="233" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="NO ONLINE REPORTING SYSTEM&lt;div&gt;LACK OF CCTV CAMERAS&lt;/div&gt;&lt;div&gt;POOR INTERNET CONNECTIVITY&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="198" y="222" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="INADEQUATE PATROLS&amp;nbsp;&lt;div&gt;POOR SUPERVISION&amp;nbsp;&lt;/div&gt;&lt;div&gt;POOR COMMUNICATION&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="533" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FEW SECURITY OFFICERS&lt;div&gt;SLOW EMERGENCY RESPONSE&lt;/div&gt;&lt;div&gt;POOR TRAINING&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="340" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="v1GXVv18JTcF0x2yr8gm-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="WEAK LAW ENFORCEMENT&lt;div&gt;POOR DISCIPLINARY MEASURES&lt;/div&gt;&lt;div&gt;LOW SECURITY AWARENESS&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="205" y="597" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

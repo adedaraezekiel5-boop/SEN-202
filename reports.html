@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Reports — SIM</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container topbar">
+            <div class="brand">SIM</div>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="report.html">Report Incident</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <h1>Sample Reports</h1>
+            <div style="display:flex;gap:12px;margin:12px 0">
+                <input type="text" placeholder="Search reports"
+                    style="padding:10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);flex:1">
+                <select
+                    style="padding:10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04)">
+                    <option>All Statuses</option>
+                    <option>Pending</option>
+                    <option>Resolved</option>
+                    <option>Under Review</option>
+                </select>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Incident ID</th>
+                        <th>Incident Type</th>
+                        <th>Location</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>SIM001</td>
+                        <td>Theft</td>
+                        <td>Hostel A</td>
+                        <td>01/07/2026</td>
+                        <td>Pending</td>
+                    </tr>
+                    <tr>
+                        <td>SIM002</td>
+                        <td>Assault</td>
+                        <td>Faculty Gate</td>
+                        <td>30/06/2026</td>
+                        <td>Resolved</td>
+                    </tr>
+                    <tr>
+                        <td>SIM003</td>
+                        <td>Vandalism</td>
+                        <td>Library</td>
+                        <td>28/06/2026</td>
+                        <td>Under Review</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="muted">© 2026 SIM</div>
+        </div>
+    </footer>
+</body>
+
+</html>

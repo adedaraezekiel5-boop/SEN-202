@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Report Incident — SIM</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container topbar">
+            <div class="brand">SIM</div>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="reports.html">Reports</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section style="max-width:900px;margin:0 auto">
+            <h1>Report an Incident</h1>
+            <p class="muted">Fill in the details below. This is a static form and will not submit.</p>
+
+            <form>
+                <div class="form-row">
+                    <div class="field"><label>Incident Title</label><input type="text" placeholder="Brief title"></div>
+                    <div class="field"><label>Incident Type</label>
+                        <select>
+                            <option>Theft</option>
+                            <option>Assault</option>
+                            <option>Vandalism</option>
+                            <option>Suspicious Activity</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="field"><label>Date</label><input type="date"></div>
+                    <div class="field"><label>Time</label><input type="time"></div>
+                </div>
+
+                <div class="form-row">
+                    <div class="field"><label>Location</label><input type="text" placeholder="Where did it happen?">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="field"><label>Description</label><textarea
+                            placeholder="Describe the incident in detail"></textarea></div>
+                </div>
+
+                <div class="form-row">
+                    <div class="field"><label>Upload Image</label><input type="file" accept="image/*"></div>
+                    <div class="field"><label>Emergency Level</label>
+                        <select>
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div style="margin:12px 0"><label style="display:flex;align-items:center;gap:8px"><input
+                            type="checkbox"> Report anonymously</label></div>
+
+                <div style="display:flex;gap:12px">
+                    <button class="btn" type="button">Submit Report</button>
+                    <button class="btn ghost" type="reset">Reset</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="muted">© 2026 SIM</div>
+        </div>
+    </footer>
+</body>
+
+</html>
